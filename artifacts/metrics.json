@@ -1,0 +1,2249 @@
+{
+  "rows_raw": 541909,
+  "rows_clean": 392692,
+  "customers": 4338,
+  "train": 3470,
+  "test": 868,
+  "version": "1.0",
+  "optimal_k": 2,
+  "k_table": [
+    {
+      "k": 2,
+      "inertia": 7215.716453900928,
+      "silhouette": 0.4220468686800468
+    },
+    {
+      "k": 3,
+      "inertia": 5281.6587869028135,
+      "silhouette": 0.34223196632100217
+    },
+    {
+      "k": 4,
+      "inertia": 4348.98301379803,
+      "silhouette": 0.32755620035146454
+    },
+    {
+      "k": 5,
+      "inertia": 3629.4109030954314,
+      "silhouette": 0.323465231748712
+    },
+    {
+      "k": 6,
+      "inertia": 3170.66636248619,
+      "silhouette": 0.3182236512904813
+    },
+    {
+      "k": 7,
+      "inertia": 2820.5722205228817,
+      "silhouette": 0.3081830624808038
+    },
+    {
+      "k": 8,
+      "inertia": 2555.844316604364,
+      "silhouette": 0.3035032990649857
+    },
+    {
+      "k": 9,
+      "inertia": 2331.098919493161,
+      "silhouette": 0.30025065626971575
+    },
+    {
+      "k": 10,
+      "inertia": 2118.6968958772095,
+      "silhouette": 0.32402468657125155
+    }
+  ],
+  "silhouette_train": 0.4220468686800468,
+  "silhouette_test": 0.41979511877560416,
+  "baseline_silhouette_test": 0.39358352359308635,
+  "tree_accuracy": 0.988479262672811,
+  "tree_baseline_accuracy": 0.5702764976958525,
+  "tree_importances": {
+    "TotalSpent": 0.9425941901546226,
+    "TotalQuantity": 0.05740580984537735,
+    "TotalOrders": 0.0,
+    "AvgOrderValue": 0.0
+  },
+  "tree_root_feature": "TotalSpent",
+  "tree_threshold_pounds": 852.314997081905,
+  "cluster_names": {
+    "1": "Low-Value Customers",
+    "0": "High-Value Customers"
+  },
+  "segment_order": [
+    "High-Value Customers",
+    "Low-Value Customers"
+  ],
+  "segments": {
+    "Low-Value Customers": {
+      "key": "low",
+      "short": "Low-Value",
+      "description": "Bought once or twice with small orders. Easy to lose after the first purchase.",
+      "action_label": "Win-back offers",
+      "actions": [
+        "Welcome-back email with a time-limited voucher",
+        "Recommend best-sellers related to the first order",
+        "Free-shipping threshold to raise the order value"
+      ],
+      "name": "Low-Value Customers",
+      "customers": 2502,
+      "customers_pct": 57.676348547717836,
+      "avg_spent": 382.88965347721825,
+      "avg_quantity": 220.26059152677857,
+      "avg_orders": 1.7162270183852917,
+      "avg_order_value": 248.69059461002627,
+      "revenue": 957989.9130000001,
+      "revenue_pct": 10.779423826154975,
+      "revenue_per_customer": 382.88965347721825,
+      "returned_pct": 2.5111496137433758,
+      "customers_returned_pct": 18.984812150279776,
+      "recommend_title": "Recommend (what High-Value customers buy)",
+      "recommend": [
+        "Pack Of 72 Retrospot Cake Cases",
+        "Lunch Bag Red Retrospot",
+        "Regency Cakestand 3 Tier"
+      ]
+    },
+    "High-Value Customers": {
+      "key": "high",
+      "short": "High-Value",
+      "description": "Buys often and spends a lot. This group brings most of the store's revenue.",
+      "action_label": "Loyalty & retention",
+      "actions": [
+        "Loyalty programme and early access to new products",
+        "Personal thank-you offers instead of discounts",
+        "Watch them: a drop in orders is an early churn warning"
+      ],
+      "name": "High-Value Customers",
+      "customers": 1836,
+      "customers_pct": 42.32365145228216,
+      "avg_spent": 4318.74672167756,
+      "avg_quantity": 2505.942265795207,
+      "avg_orders": 7.754901960784314,
+      "avg_order_value": 647.8885240757681,
+      "revenue": 7929218.981,
+      "revenue_pct": 89.22057617384502,
+      "revenue_per_customer": 4318.746721677559,
+      "returned_pct": 7.241844012328963,
+      "customers_returned_pct": 58.87799564270153,
+      "recommend_title": "Recommend (top sellers in this segment)",
+      "recommend": [
+        "Regency Cakestand 3 Tier",
+        "White Hanging Heart T-Light Holder",
+        "Pack Of 72 Retrospot Cake Cases"
+      ]
+    }
+  },
+  "what_if": {
+    "moved": 250,
+    "extra_revenue": 983964.2670500852,
+    "increase_pct": 11.071690547460708
+  },
+  "total_revenue": 8887208.894,
+  "scatter_sample": [
+    {
+      "x": 0.6931471805599453,
+      "y": 4.889897898613436,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.17126208791851,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.961987749755856,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.180907299649593,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 7.267525427828172,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.977962080025035,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.95246380975825,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.4395130632148145,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.890680328191671,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.329489149614112,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.0794415416798357,
+      "y": 7.837720093003111,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 4.1588830833596715,
+      "y": 11.300373622940477,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.024319794766853,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.551980357473973,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 7.603548954482988,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.623578405880983,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.208127142322502,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 7.534132116408228,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 7.341535698070348,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.0682750735426705,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.8903717578961645,
+      "y": 9.259653256646303,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 8.161466369296502,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.659098867029561,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.1972245773362196,
+      "y": 7.809561616655318,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.83075942537543,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.789195352504331,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 8.096400209353131,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.0882736030360425,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 7.885001871924596,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.031165913959534,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.0606174057962985,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.9300841244652,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.296243383424822,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.84450048159508,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.217324207338505,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.4849066497880004,
+      "y": 7.591644738779161,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 3.4339872044851463,
+      "y": 9.83317291504409,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.120880817152784,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 7.057097272731341,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.1972245773362196,
+      "y": 7.758692224146705,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.4849066497880004,
+      "y": 8.46761631787212,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.765661211702066,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 6.782520800150454,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.218191322068752,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.260248491657529,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.931422568022302,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.714062784063757,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.7781476070590925,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.380864627515602,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.627554127539443,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.393339886365589,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.145172475411292,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.151476586982076,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.4038928590966755,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.491400044716921,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.32544603393629,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.933851783703411,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.833213344056216,
+      "y": 9.13008647533716,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.183612715167257,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.615051882646502,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.964221810714108,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.262431087983628,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.999495457544853,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.218659878862289,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.3978952727983707,
+      "y": 7.718681050744145,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.903862086371859,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.519225917888408,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 4.02535169073515,
+      "y": 9.048777455940112,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 8.162670216045587,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.570574791610563,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.149557446167864,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.772588722239781,
+      "y": 9.045179131116987,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.865476063654188,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.229235205360593,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.5227543440063265,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.275044467226023,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 8.529185001388596,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 7.265877175579781,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.5542609856927125,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.712808285863513,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.94382247363014,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.665110944007932,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.274253417348632,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.060990609756592,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.860301775655642,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 3.1354942159291497,
+      "y": 10.189711061801596,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.821087692210561,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.8243468240563,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.17188847120203,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.347802151813069,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.353326249578836,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.70002355040989,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.647844003475713,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.342755020769874,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 7.197577559553778,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.841310038608051,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.39094511686889,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 3.367295829986474,
+      "y": 8.74772855584191,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.408199247474378,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.641516432427338,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.6390573296152584,
+      "y": 8.388707334356674,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.163582841069827,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.370451964307236,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 8.058643712215618,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.934153180394868,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 7.6004023345004,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.5736242994783,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.436951329565632,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.4239802997335635,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.302585092994046,
+      "y": 6.911647693697481,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.923453336491439,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.657407526177046,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.81257708704831,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.85821882796062,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.019010387342232,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.309059463079938,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.581831214273488,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.3978952727983707,
+      "y": 8.819124262985744,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 8.039389621570026,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.612753146812557,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.364836811668883,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.255154855067978,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.3978952727983707,
+      "y": 8.151125703889235,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.517683880791149,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.846438775057725,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.316727563085719,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.908676393786758,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.682997926190526,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.663604921153483,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.757757630038034,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.048482673330305,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 7.2795395007214125,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.939354092091292,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.406978991069148,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.211364832983292,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.204729049594601,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.494500736279464,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.488733695691184,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 6.978549194282216,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.646669009574865,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.866572791402729,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.707913129070193,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.822175603890787,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.625087281686058,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.85214500685857,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.575563866544399,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.1837364347551045,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.0794415416798357,
+      "y": 7.367582301776312,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.3978952727983707,
+      "y": 8.299295854621981,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.6390573296152584,
+      "y": 8.675319386969873,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.0794415416798357,
+      "y": 7.2023633115046515,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.595050369416567,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.606500351849647,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.380219882167671,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.881782701906185,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.050044303325521,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.769377877687473,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.0794415416798357,
+      "y": 7.702614828798631,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.313620507419839,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.5649493574615367,
+      "y": 8.527331623389161,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 5.9410918814433105,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.47916994643317,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.665645500491627,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.647271362006727,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.9396511539657,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.711320663504336,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.211723943242329,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.243584206658709,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.4849066497880004,
+      "y": 8.40372881690387,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.337441921232086,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.807824440357088,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 8.81726815379798,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.950910549296065,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.3267418914616185,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.158480421360237,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.018544551511725,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.634968158655841,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.573700826991937,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.6065370902173655,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.5842479059610115,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.715645167198713,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.189283445523902,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.550320446542799,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.555356891810665,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 7.443008114269093,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 8.440258149942116,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.858571324462998,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.358094570583897,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.1298987149230735,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.2367078849163455,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.014892884348897,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.049535443053812,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.731397641689174,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.914050969580866,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.122283930911342,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.48848307736504,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.945619303018016,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.567066163812884,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.3978952727983707,
+      "y": 7.601832027360015,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.469095266016332,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.624861723262153,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.1972245773362196,
+      "y": 8.054497196253768,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.00921017763747,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.237983327508337,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.511298970378021,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.1972245773362196,
+      "y": 8.675978258718553,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.717784330357226,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.542947351813216,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.98718038316893,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 6.970795803683085,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 4.5217885770490405,
+      "y": 11.012606947722134,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.09960120571256,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.302585092994046,
+      "y": 7.653997629576229,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.1972245773362196,
+      "y": 7.3157904150707145,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.876979193117597,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.40703723326228,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.6989706432467875,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.938781190328272,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.4925262902571115,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 3.8066624897703196,
+      "y": 10.849886450287096,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.9940980992041535,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.2608879564964575,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.818038427312331,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.344846575345921,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.397862553264747,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 3.295836866004329,
+      "y": 8.987936546996973,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.035624962893636,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.304521925890991,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.366975980862403,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.324424057597627,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.195629131824389,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.6902706855196055,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 7.201409482704207,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 4.8283137373023015,
+      "y": 10.6095716886512,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.8328633720008725,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.265794174842477,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.0794415416798357,
+      "y": 7.192445379947863,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.61480602592395,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.1720169104318625,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 7.630679684529584,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 6.8260136289229445,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 9.441676670894656,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.04334516898497,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.928949094989139,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.9441393028078915,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.898916330314933,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.408611159989984,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.476803117799309,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.371731498193053,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.25099788520506,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.500177941687698,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.517080256346608,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.132095676847728,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 6.0053181413965175,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.035959786994534,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.1972245773362196,
+      "y": 6.893565072546089,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.640310051700627,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.308316996859543,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.073171812563154,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.440858053330147,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.902010196224638,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.3978952727983707,
+      "y": 8.28045768658256,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 6.890110521808668,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.455843009727984,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.416722430926658,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.7136657821413905,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.7622594012308666,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 7.935769837637909,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.263098336353601,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.550237122496749,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.609618304598452,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.908986244508535,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.516585630812605,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.651624090561262,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.06951692181073,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.690867121830435,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.330203555410359,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 7.0353038099288,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.0280684444921455,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 8.310978042729836,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.0332780499213925,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.10180775865179,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.4849066497880004,
+      "y": 8.264685193972111,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.22408306878471,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.820158276001622,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.50246015642561,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.801060414120672,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.2740461341708045,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.425874699962912,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.3978952727983707,
+      "y": 7.859324347661553,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.469156586232957,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.14353315274717,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.9851446183631625,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.273650292389248,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.302585092994046,
+      "y": 7.520142411307983,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.69608626802173,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.744706797531768,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.901539839579995,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.389434973453886,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.239027502962935,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.660024422032584,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.428250657915328,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 5.778920868124441,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.437209365414655,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.015730373647435,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.674696248636701,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.1972245773362196,
+      "y": 8.373895405306746,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 6.84622024286434,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.048884037975468,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.373524546769825,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.780620051380789,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.337922474636114,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.508618809848949,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.977593791422191,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.032747819149021,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.9444389791664403,
+      "y": 8.903219925879805,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.068400930946398,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.418837907265026,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 3.2771447329921766,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.830708768228588,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.32908902521479,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.248854923817375,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.215044447354215,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 3.091042453358316,
+      "y": 8.626961976361729,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.4097601137223315,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.1972245773362196,
+      "y": 7.553333799033199,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.15010733938285,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.6390573296152584,
+      "y": 8.46206307213662,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.787204082795274,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.909048705126217,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.523092298503236,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 9.196774773912752,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.911041721056532,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.183523608545955,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.215247893709531,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.967494803332995,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.2879639544685455,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 3.1780538303479458,
+      "y": 9.655756055028828,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.548686904115838,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.891036292375263,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.5649493574615367,
+      "y": 9.846753695617958,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.4849066497880004,
+      "y": 8.062111277564622,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 3.691874963093735,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.655388868991024,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.01515665936477,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.683310881934879,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.483688222474311,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.354491772518179,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.242790769692349,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.088046644954226,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.884881061705198,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.888888413724063,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 7.283159725605137,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.427836170705175,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.416558859796489,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 8.231463877756003,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.3978952727983707,
+      "y": 7.863282108506616,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.029457048336844,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.559785194721083,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.430386936461763,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.40294761562612,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.79727281774354,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.3978952727983707,
+      "y": 8.200376120238847,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.70805020110221,
+      "y": 9.69341445941133,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.0794415416798357,
+      "y": 6.956602584376121,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 7.808826783715542,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.3978952727983707,
+      "y": 7.811564439114215,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.4643234711171225,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 7.1284157500025405,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.773346224518516,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.517431271680085,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 3.7074558396868715,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.998688392197302,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 3.5553480614894135,
+      "y": 9.716877814621636,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.876809224383177,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.9459101490553132,
+      "y": 5.996103769256407,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.928302726869797,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.304001183016334,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.4844649281755204,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.328989800540907,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.520856740447811,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.829912458665998,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 3.9512437185814275,
+      "y": 10.454074128115597,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.986753467377863,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.735216540145732,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.530262073815315,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.075024140206913,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.696342650543626,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.415113325649775,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.66704933159998,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.32280727501391,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.062911438661627,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 3.295836866004329,
+      "y": 8.63516820864298,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.515482764659955,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.119190700650601,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.4049970586737315,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.34795265434013,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 5.541655625147766,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.071199515126835,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.049025657632513,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.791759469228055,
+      "y": 6.855672199111912,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 2.1972245773362196,
+      "y": 8.189880081639725,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 7.415716805133478,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 6.1133281348648225,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.0794415416798357,
+      "y": 7.388822480583852,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.055799846050629,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 6.615422408314929,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.745595977469612,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 6.329025476602274,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.900820428089049,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.611545619640562,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.3862943611198906,
+      "y": 7.254644498519316,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.854776354191251,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 5.74604343337071,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.492860854269306,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 2.6390573296152584,
+      "y": 7.934495555412452,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 0.6931471805599453,
+      "y": 4.810068296960951,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.6094379124341003,
+      "y": 7.087490159879325,
+      "segment": "High-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.483565961875693,
+      "segment": "Low-Value Customers"
+    },
+    {
+      "x": 1.0986122886681098,
+      "y": 6.43414515414229,
+      "segment": "Low-Value Customers"
+    }
+  ],
+  "scatter_total": 4338,
+  "limits": {
+    "max_spending": 300000
+  }
+}
